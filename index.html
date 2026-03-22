@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study jud Bai - Physics E202</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+<div id="quiz-container">
+    <div class="header-section">
+        <span class="emoji-icon">📚</span>
+        <h1>Study jud Bai</h1>
+        <p class="subtitle">Physics E202 Comprehensive Exam</p>
+    </div>
+    
+    <div id="progress-container" class="hidden">
+        <div id="progress-bar"></div>
+    </div>
+
+    <div id="setup">
+        <p class="instruction-text">Enter your name to start the exam:</p>
+        <input type="text" id="username" placeholder="Your Name, Bai">
+        <button class="primary-btn" onclick="startQuiz()">Start Exam 🚀</button>
+    </div>
+    
+    <div id="question-box" class="hidden">
+        <h2 id="question-text"></h2>
+        <div id="options"></div>
+    </div>
+
+    <div id="results" class="hidden">
+        <h2>🎉 Exam Complete! 🎉</h2>
+        <p id="final-score" class="score-display"></p>
+        
+        <div id="review-section"></div>
+
+        <div class="leaderboard-section">
+            <h3>Top Rankings (Local)</h3>
+            <ul id="leaderboard-list"></ul>
+        </div>
+        
+        <div class="button-group">
+            <button id="share-btn" class="secondary-btn" onclick="shareScore()">Share Result 📤</button>
+            <button class="primary-btn" onclick="location.reload()">Restart Exam 🔄</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
